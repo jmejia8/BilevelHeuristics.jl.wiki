@@ -17,6 +17,8 @@ $G_j(x,y) \leq 0$
 
 # Code for solving TP1
 
+The package implements some test problems, inclusing TP and DS benchmark problems.
+
 ```julia
 using BilevelHeuristics
 using DelimitedFiles # to save front
@@ -47,3 +49,12 @@ ul_front = fvals([sol[1] for sol in final_archive])
 writedlm("data.csv", ul_front, ',')
 
 ```
+
+**Note:** The function `TestProblems.get_problem` receives the name of the test problem, and returns the following:
+
+- `F` is the upper-level objective function.
+- `f` is the lower-level objective function.
+- `bounds_ul` is the upper-level bounds.
+- `bounds_ll` is the lower-level bounds. 
+- `Ψ`-mapping that receives upper-level decision vector and return a Matrix containing lower-level optimal solutions.
+- `o` contain a sampled optimal solutions.
