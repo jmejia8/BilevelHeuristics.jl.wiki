@@ -1,5 +1,7 @@
 This is an example solving Multi-Objective Bilevel Optimization problems.
 
+**Note:** This module relies on [Metaheuristics.jl](https://github.com/jmejia8/Metaheuristics.jl), then problem definitions and options are similar to such package.
+
 # Problem
 This package solves the following bilevel problem.
 
